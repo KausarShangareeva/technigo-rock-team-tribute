@@ -48,7 +48,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-team-tribute/
+technigo-rock-team-tribute/
 ├── index.html     # The page
 ├── style.css      # Styles
 └── img/           # Team photos
@@ -61,8 +61,8 @@ js-project-team-tribute/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-team-tribute.git
-cd js-project-team-tribute
+git clone https://github.com/KausarShangareeva/technigo-rock-team-tribute.git
+cd technigo-rock-team-tribute
 ```
 
 **2. Open it**

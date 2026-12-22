@@ -1,59 +1,96 @@
-# 🌟 My First Project
+<div align="center">
 
-Welcome to my very first coding project! This is the start of my programming journey. I worked together with **@mikaelasturk** and **@carro-barro** at **Technigo** school. This project helped me learn the basics of coding and teamwork.  
+<br />
+
+# 🪨 Rock Team 2
+
+### _My very first coding project_
+
+<br />
+
+![HTML5](https://img.shields.io/badge/HTML5-First%20page-FF3D6E?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-First%20styles-0A2BFF?style=flat-square&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-First%20teamwork-FFC800?style=flat-square&logo=github&logoColor=white)
+
+<br />
+
+> Where it all started. A small page that introduces our team,
+> built at **Technigo** by three future developers.
+
+<br />
+
+🎓 _Technigo JavaScript Development Bootcamp, 2025._
+
+<br />
+
+</div>
 
 ---
 
-## 🚀 What I Learned
-- How to collaborate in a team on GitHub  
-- Basic HTML, CSS
-- Project structure and file organization  
-- Committing and pushing code  
-- Communicating effectively with team members  
+## ✨ Features
+
+- **👋 Team cards** — a photo, a short story and a link for each of us
+- **🤝 Real teamwork** — three people, one repository
+- **🎨 Playful design** — bold headings and colourful boxes
 
 ---
 
-## 💡 About This Project
-This is my **first team project**. We focused on learning and experimenting with code rather than building a complex app. The main goal was to **practice teamwork, coding basics, and project organization**.  
+## 🧰 Tools & Tech Stack
+
+| Layer        | Tools                         |
+| ------------ | ----------------------------- |
+| **Markup**   | HTML5                         |
+| **Styling**  | CSS3, Montserrat              |
+| **Teamwork** | Git, GitHub and pull requests |
 
 ---
 
-## 🛠️ Technologies Used
-- HTML
-- CSS
-- Git & GitHub  
-
----
-
-## 📦 File Structure
+## 📁 Project Structure
 
 ```
-my-first-project/
-├── index.html # HTML structure
-└── styles.css # Styles and layout
+js-project-team-tribute/
+├── index.html     # The page
+├── style.css      # Styles
+└── img/           # Team photos
 ```
----
-
-## 👩‍💻 Team Members
-- @mikaelasturk
-- @carro-barro  
-- Me  
 
 ---
 
-## 🧠 How It Works
-1. We planned the project together and divided tasks.  
-2. Each team member worked on their part (HTML, CSS).  
-3. We merged our work on GitHub using pull requests.  
-4. The final project showcases a simple webpage with interactive elements and styling.  
+## 🚀 Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KausarShangareeva/js-project-team-tribute.git
+cd js-project-team-tribute
+```
+
+**2. Open it**
+
+Open `index.html` in a browser.
 
 ---
 
-## ❗ Important
-This is my **first coding project**, so the code is simple and meant for learning.  
+## 👩‍💻 The Team
+
+- Mikaela — [@mikaelasturk](https://github.com/mikaelasturk)
+- Carolina — [@carro-barro](https://github.com/carro-barro)
+- Kausar — [@KausarShangareeva](https://github.com/KausarShangareeva)
 
 ---
 
-## 📄 License
-This project is free for educational use.  
+## 📝 What I Learned
 
+- The basics of HTML and CSS
+- Working on the same project with Git and GitHub
+- Sharing tasks and talking as a team
+
+---
+
+<div align="center">
+
+<br />
+
+The first of many 🪨
+
+</div>
